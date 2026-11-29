@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Spirit and Frequency Charging Beneath the Toxic Dump</title>
+      <description>✨ Sound Exploration: SPIRIT AND FREQUENCY CHARGING BENEATH THE TOXIC DUMP
+🎧 Sound Profile: Speed Metal
+🌌 Atmosphere: Galloping Speed Metal Energy &amp; Thrashing Solos · 214 BPM · F Harmonic Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sun, 29 Nov 2026 15:51:17 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-29.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-29.mp3" length="20485267" type="audio/mpeg" />
+      <itunes:duration>853</itunes:duration>
+    </item>
+    <item>
       <title>Dirge for the Medieval Forest Clearing</title>
       <description>✨ Sound Exploration: DIRGE FOR THE MEDIEVAL FOREST CLEARING
 🎧 Sound Profile: Dungeon Synth
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-16.mp3" length="17690374" type="audio/mpeg" />
       <itunes:duration>737</itunes:duration>
-    </item>
-    <item>
-      <title>The Vinyl Charge of the Abandoned Pit</title>
-      <description>✨ Sound Exploration: THE VINYL CHARGE OF THE ABANDONED PIT
-🎧 Sound Profile: Death Metal
-🌌 Atmosphere: Brutal Death Metal Soundscape &amp; Industrial Noise · 184 BPM · C Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Sun, 15 Nov 2026 14:17:30 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-15.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-15.mp3" length="24181698" type="audio/mpeg" />
-      <itunes:duration>1007</itunes:duration>
     </item>
   </channel>
 </rss>
