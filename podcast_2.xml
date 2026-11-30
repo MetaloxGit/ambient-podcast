@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Restless Amplifiers in D Dorian</title>
+      <description>✨ Sound Exploration: RESTLESS AMPLIFIERS IN D DORIAN
+🎧 Sound Profile: Hardcore Punk
+🌌 Atmosphere: Mosh-Ready Hardcore Punk &amp; Sludgy Breakdowns · 203 BPM · D Dorian
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Mon, 30 Nov 2026 19:42:25 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-30.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-30.mp3" length="23105244" type="audio/mpeg" />
+      <itunes:duration>962</itunes:duration>
+    </item>
+    <item>
       <title>Spirit and Frequency Charging Beneath the Toxic Dump</title>
       <description>✨ Sound Exploration: SPIRIT AND FREQUENCY CHARGING BENEATH THE TOXIC DUMP
 🎧 Sound Profile: Speed Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-17.mp3" length="20641375" type="audio/mpeg" />
       <itunes:duration>860</itunes:duration>
-    </item>
-    <item>
-      <title>Drifting Ravens in G# Dorian</title>
-      <description>✨ Sound Exploration: DRIFTING RAVENS IN G# DORIAN
-🎧 Sound Profile: Medieval Folk Metal
-🌌 Atmosphere: Epic Folk Metal Celebration &amp; Anthemic Riffs · 124 BPM · G# Dorian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Mon, 16 Nov 2026 16:21:26 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-16.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-16.mp3" length="17690374" type="audio/mpeg" />
-      <itunes:duration>737</itunes:duration>
     </item>
   </channel>
 </rss>
