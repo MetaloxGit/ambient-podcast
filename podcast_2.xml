@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Death Protocol Humming Within the Ashen Mourning Hall</title>
+      <description>✨ Sound Exploration: DEATH PROTOCOL HUMMING WITHIN THE ASHEN MOURNING HALL
+🎧 Sound Profile: Dark Synth Punk
+🌌 Atmosphere: Gothic Darkwave Atmospheres &amp; Dystopian Beats · 101 BPM · F# Phrygian Dominant
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Wed, 02 Dec 2026 03:27:24 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-02.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-02.mp3" length="13745675" type="audio/mpeg" />
+      <itunes:duration>572</itunes:duration>
+    </item>
+    <item>
       <title>Restless Amplifiers in D Dorian</title>
       <description>✨ Sound Exploration: RESTLESS AMPLIFIERS IN D DORIAN
 🎧 Sound Profile: Hardcore Punk
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-18.mp3" length="16130550" type="audio/mpeg" />
       <itunes:duration>672</itunes:duration>
-    </item>
-    <item>
-      <title>Vinyl and Silence Exploding Beyond the Hollow Mountain</title>
-      <description>✨ Sound Exploration: VINYL AND SILENCE EXPLODING BEYOND THE HOLLOW MOUNTAIN
-🎧 Sound Profile: Doom Metal
-🌌 Atmosphere: Fuzz-Drenched Doom Metal &amp; Ancient Synth Pads · 60 BPM · G# Phrygian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Tue, 17 Nov 2026 16:27:07 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-17.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-17.mp3" length="20641375" type="audio/mpeg" />
-      <itunes:duration>860</itunes:duration>
     </item>
   </channel>
 </rss>
