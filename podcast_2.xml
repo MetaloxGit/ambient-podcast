@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>March for the Razor-Edged Transit Tunnel</title>
+      <description>✨ Sound Exploration: MARCH FOR THE RAZOR-EDGED TRANSIT TUNNEL
+🎧 Sound Profile: Industrial Metal
+🌌 Atmosphere: Machine-Forged Metal Soundscape &amp; Dark Ambient Layers · 157 BPM · G# Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Fri, 04 Dec 2026 15:18:34 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-04.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-04.mp3" length="24582312" type="audio/mpeg" />
+      <itunes:duration>1024</itunes:duration>
+    </item>
+    <item>
       <title>G Phrygian Lullaby Across the Funeral Hall</title>
       <description>✨ Sound Exploration: G PHRYGIAN LULLABY ACROSS THE FUNERAL HALL
 🎧 Sound Profile: Crust Punk
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-20.mp3" length="24417427" type="audio/mpeg" />
       <itunes:duration>1017</itunes:duration>
-    </item>
-    <item>
-      <title>Silent Snow Across the Sacred Server Farm</title>
-      <description>✨ Sound Exploration: SILENT SNOW ACROSS THE SACRED SERVER FARM
-🎧 Sound Profile: Hardcore Punk
-🌌 Atmosphere: Hardcore Punk-Inspired Assault &amp; Dystopian Beats · 202 BPM · E Phrygian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Thu, 19 Nov 2026 16:01:12 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-19.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-19.mp3" length="26883177" type="audio/mpeg" />
-      <itunes:duration>1120</itunes:duration>
     </item>
   </channel>
 </rss>
