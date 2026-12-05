@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>A Minor Prayer Beyond the Candlelit Cellar</title>
+      <description>✨ Sound Exploration: A MINOR PRAYER BEYOND THE CANDLELIT CELLAR
+🎧 Sound Profile: Dungeon Synth
+🌌 Atmosphere: Ancient Fantasy Synth Atmospheres &amp; Tavern Rhythms · 73 BPM · A Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sat, 05 Dec 2026 15:55:09 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-05.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-05.mp3" length="15309261" type="audio/mpeg" />
+      <itunes:duration>637</itunes:duration>
+    </item>
+    <item>
       <title>March for the Razor-Edged Transit Tunnel</title>
       <description>✨ Sound Exploration: MARCH FOR THE RAZOR-EDGED TRANSIT TUNNEL
 🎧 Sound Profile: Industrial Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-21.mp3" length="24984807" type="audio/mpeg" />
       <itunes:duration>1040</itunes:duration>
-    </item>
-    <item>
-      <title>A Dorian Rampage Across the Squat</title>
-      <description>✨ Sound Exploration: A DORIAN RAMPAGE ACROSS THE SQUAT
-🎧 Sound Profile: Hardcore Punk
-🌌 Atmosphere: Hardcore Punk-Inspired Assault &amp; Sludgy Breakdowns · 215 BPM · A Dorian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Fri, 20 Nov 2026 16:08:35 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-20.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-20.mp3" length="24417427" type="audio/mpeg" />
-      <itunes:duration>1017</itunes:duration>
     </item>
   </channel>
 </rss>
