@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Iron Sky Over the Nitro Desert Strip</title>
+      <description>✨ Sound Exploration: IRON SKY OVER THE NITRO DESERT STRIP
+🎧 Sound Profile: Heavy Metal
+🌌 Atmosphere: Steel-Forged Heavy Metal &amp; High-Velocity Solos · 115 BPM · D# Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sun, 06 Dec 2026 15:57:02 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-06.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-06.mp3" length="25197966" type="audio/mpeg" />
+      <itunes:duration>1049</itunes:duration>
+    </item>
+    <item>
       <title>A Minor Prayer Beyond the Candlelit Cellar</title>
       <description>✨ Sound Exploration: A MINOR PRAYER BEYOND THE CANDLELIT CELLAR
 🎧 Sound Profile: Dungeon Synth
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-22.mp3" length="19142991" type="audio/mpeg" />
       <itunes:duration>797</itunes:duration>
-    </item>
-    <item>
-      <title>D Minor Ceremony Through the Chrome Highway</title>
-      <description>✨ Sound Exploration: D MINOR CEREMONY THROUGH THE CHROME HIGHWAY
-🎧 Sound Profile: Heavy Metal
-🌌 Atmosphere: Steel-Forged Heavy Metal &amp; Thrashing Solos · 112 BPM · D Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Sat, 21 Nov 2026 14:55:41 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-21.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-21.mp3" length="24984807" type="audio/mpeg" />
-      <itunes:duration>1040</itunes:duration>
     </item>
   </channel>
 </rss>
