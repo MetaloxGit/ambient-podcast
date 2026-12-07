@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Ghosts of Winter in the Burning Mountain Road</title>
+      <description>✨ Sound Exploration: GHOSTS OF WINTER IN THE BURNING MOUNTAIN ROAD
+🎧 Sound Profile: Thrash Metal
+🌌 Atmosphere: Palm-Muted Thrash Metal Fury &amp; Twin Lead Guitars · 189 BPM · F Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Mon, 07 Dec 2026 20:09:10 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-07.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-07.mp3" length="11998397" type="audio/mpeg" />
+      <itunes:duration>499</itunes:duration>
+    </item>
+    <item>
       <title>Iron Sky Over the Nitro Desert Strip</title>
       <description>✨ Sound Exploration: IRON SKY OVER THE NITRO DESERT STRIP
 🎧 Sound Profile: Heavy Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-23.mp3" length="18588150" type="audio/mpeg" />
       <itunes:duration>774</itunes:duration>
-    </item>
-    <item>
-      <title>Vinyl Protocol Collapsing Among the Apocalyptic Bomb Shelter</title>
-      <description>✨ Sound Exploration: VINYL PROTOCOL COLLAPSING AMONG THE APOCALYPTIC BOMB SHELTER
-🎧 Sound Profile: Crust Punk
-🌌 Atmosphere: Apocalyptic Crust Punk Noise &amp; Fast Pit Energy · 150 BPM · E Phrygian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Sun, 22 Nov 2026 14:52:27 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-22.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-22.mp3" length="19142991" type="audio/mpeg" />
-      <itunes:duration>797</itunes:duration>
     </item>
   </channel>
 </rss>
