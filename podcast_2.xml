@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>C# Phrygian Elegy for the Runed Pine Forest</title>
+      <description>✨ Sound Exploration: C# PHRYGIAN ELEGY FOR THE RUNED PINE FOREST
+🎧 Sound Profile: Doom Metal
+🌌 Atmosphere: Glacial Doom Metal Riffs &amp; Blast Beat Storms · 58 BPM · C# Phrygian
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Tue, 08 Dec 2026 19:00:22 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-08.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-08.mp3" length="17281610" type="audio/mpeg" />
+      <itunes:duration>720</itunes:duration>
+    </item>
+    <item>
       <title>Ghosts of Winter in the Burning Mountain Road</title>
       <description>✨ Sound Exploration: GHOSTS OF WINTER IN THE BURNING MOUNTAIN ROAD
 🎧 Sound Profile: Thrash Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-24.mp3" length="17284118" type="audio/mpeg" />
       <itunes:duration>720</itunes:duration>
-    </item>
-    <item>
-      <title>The Wind Uprising of the Furious Squat</title>
-      <description>✨ Sound Exploration: THE WIND UPRISING OF THE FURIOUS SQUAT
-🎧 Sound Profile: Punk Rock
-🌌 Atmosphere: Three-Chord Punk Rock Fury &amp; Dystopian Beats · 178 BPM · G Major
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Mon, 23 Nov 2026 18:43:27 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-23.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-23.mp3" length="18588150" type="audio/mpeg" />
-      <itunes:duration>774</itunes:duration>
     </item>
   </channel>
 </rss>
