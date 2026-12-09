@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Overture for Ebullition Within the Leather-Clad Bomb Crater</title>
+      <description>✨ Sound Exploration: OVERTURE FOR EBULLITION WITHIN THE LEATHER-CLAD BOMB CRATER
+🎧 Sound Profile: Heavy Metal
+🌌 Atmosphere: Steel-Forged Heavy Metal &amp; Moshpit Breakdowns · 128 BPM · G# Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Wed, 09 Dec 2026 21:38:36 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-09.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-09.mp3" length="22911520" type="audio/mpeg" />
+      <itunes:duration>954</itunes:duration>
+    </item>
+    <item>
       <title>C# Phrygian Elegy for the Runed Pine Forest</title>
       <description>✨ Sound Exploration: C# PHRYGIAN ELEGY FOR THE RUNED PINE FOREST
 🎧 Sound Profile: Doom Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-25.mp3" length="26152167" type="audio/mpeg" />
       <itunes:duration>1089</itunes:duration>
-    </item>
-    <item>
-      <title>Pipes of the Armored Sunken Temple</title>
-      <description>✨ Sound Exploration: PIPES OF THE ARMORED SUNKEN TEMPLE
-🎧 Sound Profile: Medieval Folk Metal
-🌌 Atmosphere: Tavern-Ready Folk Metal &amp; Lute and Flute Melodies · 141 BPM · F# Dorian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Tue, 24 Nov 2026 18:15:09 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-24.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-24.mp3" length="17284118" type="audio/mpeg" />
-      <itunes:duration>720</itunes:duration>
     </item>
   </channel>
 </rss>
