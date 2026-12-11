@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Ceremony for the Hidden Stone Hall</title>
+      <description>✨ Sound Exploration: CEREMONY FOR THE HIDDEN STONE HALL
+🎧 Sound Profile: Medieval Folk Metal
+🌌 Atmosphere: Epic Folk Metal Celebration &amp; Candlelit Atmospheres · 129 BPM · B Dorian
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Fri, 11 Dec 2026 23:53:54 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-11.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-11.mp3" length="26911390" type="audio/mpeg" />
+      <itunes:duration>1121</itunes:duration>
+    </item>
+    <item>
       <title>Necrotic Killing Floor, Burning Cadavers</title>
       <description>✨ Sound Exploration: NECROTIC KILLING FLOOR, BURNING CADAVERS
 🎧 Sound Profile: Death Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-27.mp3" length="24474479" type="audio/mpeg" />
       <itunes:duration>1019</itunes:duration>
-    </item>
-    <item>
-      <title>Quiet Fast Lane, Dim Skulls</title>
-      <description>✨ Sound Exploration: QUIET FAST LANE, DIM SKULLS
-🎧 Sound Profile: Thrash Metal
-🌌 Atmosphere: Thrash Metal-Inspired Riff Assault &amp; Blast Beats · 194 BPM · E Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Thu, 26 Nov 2026 17:17:11 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-26.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-26.mp3" length="24326521" type="audio/mpeg" />
-      <itunes:duration>1013</itunes:duration>
     </item>
   </channel>
 </rss>
