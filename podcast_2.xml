@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Lanterns Grinding Beneath the Spectral Sunken Cathedral</title>
+      <description>✨ Sound Exploration: LANTERNS GRINDING BENEATH THE SPECTRAL SUNKEN CATHEDRAL
+🎧 Sound Profile: Black Metal
+🌌 Atmosphere: Frostbitten Black Metal Soundscape &amp; Fantasy Choirs · 180 BPM · C# Harmonic Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sat, 12 Dec 2026 22:41:49 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-12.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-12.mp3" length="26209845" type="audio/mpeg" />
+      <itunes:duration>1092</itunes:duration>
+    </item>
+    <item>
       <title>Ceremony for the Hidden Stone Hall</title>
       <description>✨ Sound Exploration: CEREMONY FOR THE HIDDEN STONE HALL
 🎧 Sound Profile: Medieval Folk Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-28.mp3" length="20953590" type="audio/mpeg" />
       <itunes:duration>873</itunes:duration>
-    </item>
-    <item>
-      <title>Velvet Arrows in E Harmonic Minor</title>
-      <description>✨ Sound Exploration: VELVET ARROWS IN E HARMONIC MINOR
-🎧 Sound Profile: Heavy Metal
-🌌 Atmosphere: Heavy Metal-Inspired Riff Soundscape &amp; Galloping Riffs · 120 BPM · E Harmonic Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Fri, 27 Nov 2026 16:58:26 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-27.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-27.mp3" length="24474479" type="audio/mpeg" />
-      <itunes:duration>1019</itunes:duration>
     </item>
   </channel>
 </rss>
