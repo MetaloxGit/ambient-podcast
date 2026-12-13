@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Lament for the Hallowed Ruined Monastery</title>
+      <description>✨ Sound Exploration: LAMENT FOR THE HALLOWED RUINED MONASTERY
+🎧 Sound Profile: Doom Metal
+🌌 Atmosphere: Fuzz-Drenched Doom Metal &amp; Candlelit Atmospheres · 63 BPM · D Dorian
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sun, 13 Dec 2026 22:11:19 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-13.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-13.mp3" length="25693248" type="audio/mpeg" />
+      <itunes:duration>1070</itunes:duration>
+    </item>
+    <item>
       <title>Lanterns Grinding Beneath the Spectral Sunken Cathedral</title>
       <description>✨ Sound Exploration: LANTERNS GRINDING BENEATH THE SPECTRAL SUNKEN CATHEDRAL
 🎧 Sound Profile: Black Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-29.mp3" length="20485267" type="audio/mpeg" />
       <itunes:duration>853</itunes:duration>
-    </item>
-    <item>
-      <title>Dirge for the Medieval Forest Clearing</title>
-      <description>✨ Sound Exploration: DIRGE FOR THE MEDIEVAL FOREST CLEARING
-🎧 Sound Profile: Dungeon Synth
-🌌 Atmosphere: Lo-Fi Dungeon Synth Journeys &amp; Tavern Rhythms · 80 BPM · C Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Sat, 28 Nov 2026 15:48:59 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-28.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-28.mp3" length="20953590" type="audio/mpeg" />
-      <itunes:duration>873</itunes:duration>
     </item>
   </channel>
 </rss>
