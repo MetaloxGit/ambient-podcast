@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Labyrinth, Distorsion and the Fuzzed Shadows</title>
+      <description>✨ Sound Exploration: LABYRINTH, DISTORSION AND THE FUZZED SHADOWS
+🎧 Sound Profile: Black Metal
+🌌 Atmosphere: Cold Tremolo-Picked Black Metal &amp; Monolithic Grooves · 171 BPM · C Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Tue, 15 Dec 2026 02:35:00 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-15.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-15.mp3" length="13104944" type="audio/mpeg" />
+      <itunes:duration>545</itunes:duration>
+    </item>
+    <item>
       <title>Lament for the Hallowed Ruined Monastery</title>
       <description>✨ Sound Exploration: LAMENT FOR THE HALLOWED RUINED MONASTERY
 🎧 Sound Profile: Doom Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-30.mp3" length="23105244" type="audio/mpeg" />
       <itunes:duration>962</itunes:duration>
-    </item>
-    <item>
-      <title>Spirit and Frequency Charging Beneath the Toxic Dump</title>
-      <description>✨ Sound Exploration: SPIRIT AND FREQUENCY CHARGING BENEATH THE TOXIC DUMP
-🎧 Sound Profile: Speed Metal
-🌌 Atmosphere: Galloping Speed Metal Energy &amp; Thrashing Solos · 214 BPM · F Harmonic Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Sun, 29 Nov 2026 15:51:17 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-29.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-11-29.mp3" length="20485267" type="audio/mpeg" />
-      <itunes:duration>853</itunes:duration>
     </item>
   </channel>
 </rss>
