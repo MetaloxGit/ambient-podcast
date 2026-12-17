@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>A# Major Riot Through the Graffiti Wall</title>
+      <description>✨ Sound Exploration: A# MAJOR RIOT THROUGH THE GRAFFITI WALL
+🎧 Sound Profile: Punk Rock
+🌌 Atmosphere: DIY Punk Rock Energy &amp; Raw Hardcore Fury · 160 BPM · A# Major
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Thu, 17 Dec 2026 13:43:36 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-17.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-17.mp3" length="19870240" type="audio/mpeg" />
+      <itunes:duration>827</itunes:duration>
+    </item>
+    <item>
       <title>Echoes of the Vinyl Across the Blackened Mourning Hall</title>
       <description>✨ Sound Exploration: ECHOES OF THE VINYL ACROSS THE BLACKENED MOURNING HALL
 🎧 Sound Profile: Cyberpunk Downtempo
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-03.mp3" length="21638834" type="audio/mpeg" />
       <itunes:duration>901</itunes:duration>
-    </item>
-    <item>
-      <title>Death Protocol Humming Within the Ashen Mourning Hall</title>
-      <description>✨ Sound Exploration: DEATH PROTOCOL HUMMING WITHIN THE ASHEN MOURNING HALL
-🎧 Sound Profile: Dark Synth Punk
-🌌 Atmosphere: Gothic Darkwave Atmospheres &amp; Dystopian Beats · 101 BPM · F# Phrygian Dominant
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Wed, 02 Dec 2026 03:27:24 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-02.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-02.mp3" length="13745675" type="audio/mpeg" />
-      <itunes:duration>572</itunes:duration>
     </item>
   </channel>
 </rss>
