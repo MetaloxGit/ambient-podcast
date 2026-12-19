@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Meteors Glowing Over the Velvet Hall of Legends</title>
+      <description>✨ Sound Exploration: METEORS GLOWING OVER THE VELVET HALL OF LEGENDS
+🎧 Sound Profile: Heavy Metal
+🌌 Atmosphere: Twin-Guitar Heavy Metal Anthems &amp; Moshpit Breakdowns · 128 BPM · D Harmonic Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sat, 19 Dec 2026 12:43:51 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-19.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-19.mp3" length="15407690" type="audio/mpeg" />
+      <itunes:duration>641</itunes:duration>
+    </item>
+    <item>
       <title>A Harmonic Minor Ballad for the Luminous Bone Cathedral</title>
       <description>✨ Sound Exploration: A HARMONIC MINOR BALLAD FOR THE LUMINOUS BONE CATHEDRAL
 🎧 Sound Profile: Glitch Noise Art
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-05.mp3" length="15309261" type="audio/mpeg" />
       <itunes:duration>637</itunes:duration>
-    </item>
-    <item>
-      <title>March for the Razor-Edged Transit Tunnel</title>
-      <description>✨ Sound Exploration: MARCH FOR THE RAZOR-EDGED TRANSIT TUNNEL
-🎧 Sound Profile: Industrial Metal
-🌌 Atmosphere: Machine-Forged Metal Soundscape &amp; Dark Ambient Layers · 157 BPM · G# Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Fri, 04 Dec 2026 15:18:34 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-04.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-04.mp3" length="24582312" type="audio/mpeg" />
-      <itunes:duration>1024</itunes:duration>
     </item>
   </channel>
 </rss>
