@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Anthem for the Cold Pine Forest</title>
+      <description>✨ Sound Exploration: ANTHEM FOR THE COLD PINE FOREST
+🎧 Sound Profile: Black Metal
+🌌 Atmosphere: Lo-Fi Black Metal Atmospheres &amp; Lute and Flute Melodies · 173 BPM · D Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sun, 20 Dec 2026 12:49:20 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-20.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-20.mp3" length="14118704" type="audio/mpeg" />
+      <itunes:duration>588</itunes:duration>
+    </item>
+    <item>
       <title>Meteors Glowing Over the Velvet Hall of Legends</title>
       <description>✨ Sound Exploration: METEORS GLOWING OVER THE VELVET HALL OF LEGENDS
 🎧 Sound Profile: Heavy Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-06.mp3" length="25197966" type="audio/mpeg" />
       <itunes:duration>1049</itunes:duration>
-    </item>
-    <item>
-      <title>A Minor Prayer Beyond the Candlelit Cellar</title>
-      <description>✨ Sound Exploration: A MINOR PRAYER BEYOND THE CANDLELIT CELLAR
-🎧 Sound Profile: Dungeon Synth
-🌌 Atmosphere: Ancient Fantasy Synth Atmospheres &amp; Tavern Rhythms · 73 BPM · A Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Sat, 05 Dec 2026 15:55:09 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-05.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-05.mp3" length="15309261" type="audio/mpeg" />
-      <itunes:duration>637</itunes:duration>
     </item>
   </channel>
 </rss>
