@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Procession for the Door Beyond the Twisted Butcher's Hall</title>
+      <description>✨ Sound Exploration: PROCESSION FOR THE DOOR BEYOND THE TWISTED BUTCHER'S HALL
+🎧 Sound Profile: Death Metal
+🌌 Atmosphere: Blast-Beat Death Metal Heaviness &amp; Moshpit Breakdowns · 187 BPM · G# Locrian
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Tue, 22 Dec 2026 14:33:52 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-22.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-22.mp3" length="23938446" type="audio/mpeg" />
+      <itunes:duration>997</itunes:duration>
+    </item>
+    <item>
       <title>D Phrygian Requiem for the Heavy Council Estate</title>
       <description>✨ Sound Exploration: D PHRYGIAN REQUIEM FOR THE HEAVY COUNCIL ESTATE
 🎧 Sound Profile: Hardcore Punk
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-08.mp3" length="17281610" type="audio/mpeg" />
       <itunes:duration>720</itunes:duration>
-    </item>
-    <item>
-      <title>Ghosts of Winter in the Burning Mountain Road</title>
-      <description>✨ Sound Exploration: GHOSTS OF WINTER IN THE BURNING MOUNTAIN ROAD
-🎧 Sound Profile: Thrash Metal
-🌌 Atmosphere: Palm-Muted Thrash Metal Fury &amp; Twin Lead Guitars · 189 BPM · F Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Mon, 07 Dec 2026 20:09:10 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-07.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-07.mp3" length="11998397" type="audio/mpeg" />
-      <itunes:duration>499</itunes:duration>
     </item>
   </channel>
 </rss>
