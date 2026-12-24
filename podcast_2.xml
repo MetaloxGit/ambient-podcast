@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Rhapsody for Silence Over the Midnight Warehouse</title>
+      <description>✨ Sound Exploration: RHAPSODY FOR SILENCE OVER THE MIDNIGHT WAREHOUSE
+🎧 Sound Profile: Synthwave Retrofuturism
+🌌 Atmosphere: Electro-Gothic Atmospheric Soundscape &amp; Cyberpunk Electronics · 119 BPM · F Harmonic Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Thu, 24 Dec 2026 14:33:33 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-24.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-24.mp3" length="28123889" type="audio/mpeg" />
+      <itunes:duration>1171</itunes:duration>
+    </item>
+    <item>
       <title>Carrion Erupting in the Silent Snow</title>
       <description>✨ Sound Exploration: CARRION ERUPTING IN THE SILENT SNOW
 🎧 Sound Profile: Thrash Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-10.mp3" length="22454482" type="audio/mpeg" />
       <itunes:duration>935</itunes:duration>
-    </item>
-    <item>
-      <title>Overture for Ebullition Within the Leather-Clad Bomb Crater</title>
-      <description>✨ Sound Exploration: OVERTURE FOR EBULLITION WITHIN THE LEATHER-CLAD BOMB CRATER
-🎧 Sound Profile: Heavy Metal
-🌌 Atmosphere: Steel-Forged Heavy Metal &amp; Moshpit Breakdowns · 128 BPM · G# Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Wed, 09 Dec 2026 21:38:36 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-09.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-09.mp3" length="22911520" type="audio/mpeg" />
-      <itunes:duration>954</itunes:duration>
     </item>
   </channel>
 </rss>
