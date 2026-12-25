@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Velvet Confession Crawling Under the Dark Cavern</title>
+      <description>✨ Sound Exploration: VELVET CONFESSION CRAWLING UNDER THE DARK CAVERN
+🎧 Sound Profile: Dungeon Synth
+🌌 Atmosphere: Candlelit Dungeon Synth &amp; Tavern Rhythms · 79 BPM · C Harmonic Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Fri, 25 Dec 2026 14:15:28 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-25.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-25.mp3" length="21072709" type="audio/mpeg" />
+      <itunes:duration>877</itunes:duration>
+    </item>
+    <item>
       <title>Rhapsody for Silence Over the Midnight Warehouse</title>
       <description>✨ Sound Exploration: RHAPSODY FOR SILENCE OVER THE MIDNIGHT WAREHOUSE
 🎧 Sound Profile: Synthwave Retrofuturism
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-11.mp3" length="26911390" type="audio/mpeg" />
       <itunes:duration>1121</itunes:duration>
-    </item>
-    <item>
-      <title>Necrotic Killing Floor, Burning Cadavers</title>
-      <description>✨ Sound Exploration: NECROTIC KILLING FLOOR, BURNING CADAVERS
-🎧 Sound Profile: Death Metal
-🌌 Atmosphere: Brutal Death Metal Soundscape &amp; Tape-Hiss Lo-Fi · 169 BPM · A Phrygian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Thu, 10 Dec 2026 23:27:38 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-10.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-10.mp3" length="22454482" type="audio/mpeg" />
-      <itunes:duration>935</itunes:duration>
     </item>
   </channel>
 </rss>
