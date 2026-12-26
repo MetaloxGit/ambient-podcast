@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Dead Signal Above the Primeval Candlelit Cellar</title>
+      <description>✨ Sound Exploration: DEAD SIGNAL ABOVE THE PRIMEVAL CANDLELIT CELLAR
+🎧 Sound Profile: Doom Metal
+🌌 Atmosphere: Glacial Doom Metal Riffs &amp; Electro-Punk Pulse · 55 BPM · G# Phrygian
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Sat, 26 Dec 2026 13:40:42 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-26.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-26.mp3" length="19271514" type="audio/mpeg" />
+      <itunes:duration>802</itunes:duration>
+    </item>
+    <item>
       <title>Velvet Confession Crawling Under the Dark Cavern</title>
       <description>✨ Sound Exploration: VELVET CONFESSION CRAWLING UNDER THE DARK CAVERN
 🎧 Sound Profile: Dungeon Synth
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-12.mp3" length="26209845" type="audio/mpeg" />
       <itunes:duration>1092</itunes:duration>
-    </item>
-    <item>
-      <title>Ceremony for the Hidden Stone Hall</title>
-      <description>✨ Sound Exploration: CEREMONY FOR THE HIDDEN STONE HALL
-🎧 Sound Profile: Medieval Folk Metal
-🌌 Atmosphere: Epic Folk Metal Celebration &amp; Candlelit Atmospheres · 129 BPM · B Dorian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Fri, 11 Dec 2026 23:53:54 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-11.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-11.mp3" length="26911390" type="audio/mpeg" />
-      <itunes:duration>1121</itunes:duration>
     </item>
   </channel>
 </rss>
