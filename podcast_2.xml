@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>G# Phrygian Assault Beneath the Rotten Swamp</title>
+      <description>✨ Sound Exploration: G# PHRYGIAN ASSAULT BENEATH THE ROTTEN SWAMP
+🎧 Sound Profile: Death Metal
+🌌 Atmosphere: Brutal Death Metal Soundscape &amp; Tape-Hiss Lo-Fi · 197 BPM · G# Phrygian
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Tue, 29 Dec 2026 15:24:31 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-29.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-29.mp3" length="24089538" type="audio/mpeg" />
+      <itunes:duration>1003</itunes:duration>
+    </item>
+    <item>
       <title>The Datacenter of Ominous Gears</title>
       <description>✨ Sound Exploration: THE DATACENTER OF OMINOUS GEARS
 🎧 Sound Profile: Glitch Noise Art
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-16.mp3" length="22805568" type="audio/mpeg" />
       <itunes:duration>950</itunes:duration>
-    </item>
-    <item>
-      <title>Labyrinth, Distorsion and the Fuzzed Shadows</title>
-      <description>✨ Sound Exploration: LABYRINTH, DISTORSION AND THE FUZZED SHADOWS
-🎧 Sound Profile: Black Metal
-🌌 Atmosphere: Cold Tremolo-Picked Black Metal &amp; Monolithic Grooves · 171 BPM · C Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Tue, 15 Dec 2026 02:35:00 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-15.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-15.mp3" length="13104944" type="audio/mpeg" />
-      <itunes:duration>545</itunes:duration>
     </item>
   </channel>
 </rss>
