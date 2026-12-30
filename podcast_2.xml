@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Nitro Warheads in G# Harmonic Minor</title>
+      <description>✨ Sound Exploration: NITRO WARHEADS IN G# HARMONIC MINOR
+🎧 Sound Profile: Heavy Metal
+🌌 Atmosphere: Steel-Forged Heavy Metal &amp; Razor Riffs · 106 BPM · G# Harmonic Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Wed, 30 Dec 2026 14:41:00 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-30.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-30.mp3" length="11649192" type="audio/mpeg" />
+      <itunes:duration>485</itunes:duration>
+    </item>
+    <item>
       <title>G# Phrygian Assault Beneath the Rotten Swamp</title>
       <description>✨ Sound Exploration: G# PHRYGIAN ASSAULT BENEATH THE ROTTEN SWAMP
 🎧 Sound Profile: Death Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-17.mp3" length="19870240" type="audio/mpeg" />
       <itunes:duration>827</itunes:duration>
-    </item>
-    <item>
-      <title>Echoes of the Vinyl Across the Blackened Mourning Hall</title>
-      <description>✨ Sound Exploration: ECHOES OF THE VINYL ACROSS THE BLACKENED MOURNING HALL
-🎧 Sound Profile: Cyberpunk Downtempo
-🌌 Atmosphere: Atmospheric Electro-Gothic Textures &amp; Heavy Machine Rhythms · 122 BPM · C Dorian
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Wed, 16 Dec 2026 02:37:48 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-16.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-16.mp3" length="22805568" type="audio/mpeg" />
-      <itunes:duration>950</itunes:duration>
     </item>
   </channel>
 </rss>
