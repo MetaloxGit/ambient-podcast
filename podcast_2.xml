@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music" />
     <item>
+      <title>Echoes of Manipulation Across the Electric Skybridge</title>
+      <description>✨ Sound Exploration: ECHOES OF MANIPULATION ACROSS THE ELECTRIC SKYBRIDGE
+🎧 Sound Profile: Glitch Noise Art
+🌌 Atmosphere: Industrial Electro-Metal Textures &amp; Electro-Gothic Drift · 112 BPM · A Harmonic Minor
+Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
+-----------------------------------------
+💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
+Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
+👉 Official store: https://shop.musique360.fr
+🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
+-----------------------------------------</description>
+      <pubDate>Fri, 01 Jan 2027 15:19:56 GMT</pubDate>
+      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2027-01-01.mp3</guid>
+      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
+      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2027-01-01.mp3" length="24584193" type="audio/mpeg" />
+      <itunes:duration>1024</itunes:duration>
+    </item>
+    <item>
       <title>A# Minor Eulogy Beneath the Misty Mountain</title>
       <description>✨ Sound Exploration: A# MINOR EULOGY BENEATH THE MISTY MOUNTAIN
 🎧 Sound Profile: Doom Metal
@@ -249,24 +267,6 @@ Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and 
       <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
       <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-19.mp3" length="15407690" type="audio/mpeg" />
       <itunes:duration>641</itunes:duration>
-    </item>
-    <item>
-      <title>A Harmonic Minor Ballad for the Luminous Bone Cathedral</title>
-      <description>✨ Sound Exploration: A HARMONIC MINOR BALLAD FOR THE LUMINOUS BONE CATHEDRAL
-🎧 Sound Profile: Glitch Noise Art
-🌌 Atmosphere: Electro-Gothic Atmospheric Soundscape &amp; Distorted Steel Textures · 116 BPM · A Harmonic Minor
-Welcome to today's generative audio exploration on Microgroove Drift. This original composition was procedurally synthesized today to match the emotional texture of the latest RSS signal and transform it into a focused, cinematic, cyberpunk / industrial / electro-gothic soundscape.
------------------------------------------
-💿 PHYSICAL MEDIA COLLECTORS &amp; ANALOGUE ENTHUSIASTS:
-Do you love physical records? Explore our analogue &amp; ambient vinyl, CD, and cassette stock!
-👉 Official store: https://shop.musique360.fr
-🎁 Get 15% OFF physical releases with promo code 'PODCAST15'
------------------------------------------</description>
-      <pubDate>Fri, 18 Dec 2026 13:17:41 GMT</pubDate>
-      <guid isPermaLink="true">https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-18.mp3</guid>
-      <itunes:image href="https://metaloxgit.github.io/ambient-podcast/cover.jpg" />
-      <enclosure url="https://metaloxgit.github.io/ambient-podcast/ambient_2026-12-18.mp3" length="24183579" type="audio/mpeg" />
-      <itunes:duration>1007</itunes:duration>
     </item>
   </channel>
 </rss>
